@@ -1,0 +1,20 @@
+# Medical QLoRA Fine-tuning — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Core fine-tuning stack
+unsloth
+trl>=0.8.0
+peft>=0.10.0
+bitsandbytes>=0.43.0
+accelerate>=0.28.0
+
+# Data
+datasets>=2.18.0
+transformers>=4.40.0
+sentencepiece
+protobuf
+
+# Utilities
+torch>=2.1.0
+numpy
+pandas
